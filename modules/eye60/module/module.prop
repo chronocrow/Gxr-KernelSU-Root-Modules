@@ -1,0 +1,7 @@
+id=gxr-eye60
+name=Galaxy XR eye tracking at 60 Hz
+version=0.2.1
+versionCode=3
+author=ChronoLink
+description=Runs the Galaxy XR eye cameras and eye tracker at 60 a second instead of 30. Applies after boot, edits six rate numbers in /data/vendor/qvr/anorak_camera.txt, and restarts the camera provider and perception host once (every camera stops for some seconds). The /vendor original is untouched and init rewrites the copy every boot. 60 is the sensors' ceiling. Exposure and LEDs are not changed. Installs disabled. Action reports state. Disable the module and reboot, or run action.sh off, to return to stock. SM-I610, firmware I610UEU2AZF3.
+updateJson=https://raw.githubusercontent.com/chronocrow/Gxr-KernelSU-Root-Modules/main/updates/eye60.json

@@ -1,0 +1,7 @@
+id=gxr-blackfloor
+name=Galaxy XR black floor
+version=0.2.7
+versionCode=9
+author=ChronoLink
+description=Lowers the Galaxy XR micro-OLED black floor by disabling QDCM PostBlendIGC dithering. Applies after boot, writes persist/display, and restarts the display composer once. EFS originals are untouched. Installs disabled. Action reports state. Disable the module and reboot, or run action.sh off, to return to stock. SM-I610, firmware I610UEU2AZF3, panel SONY_e34400.
+updateJson=https://raw.githubusercontent.com/chronocrow/Gxr-KernelSU-Root-Modules/main/updates/blackfloor.json
